@@ -112,23 +112,15 @@ curl http://localhost:8080/actuator/health
 3. Click **Install** (nếu chưa cài)
 4. Restart IntelliJ
 
-### Bước 2: Tạo Run Configuration cho Từng Service
+> [!CAUTION]
+> Khi mở project bằng IntelliJ, nhớ mở thực mục `backend` (nằm trong `apsas-test`), không phải thư mục `apsas-test`.
 
-#### Cách 2a: Sử dụng Run Configuration có sẵn
+
+### Bước 2: Tạo Run Configuration cho Từng Service
 
 1. Click dropdown **Run Configuration** (góc trên phải)
 2. Chọn service muốn chạy
 3. Click **Run** (Shift + F10) hoặc **Debug** (Shift + F9)
-
-#### Cách 2b: Tạo Run Configuration Manual
-
-1. **Run** → **Edit Configurations...**
-2. Click **+** → **Spring Boot**
-3. Điền thông tin:
-    - **Name**: ví dụ "Service Registry"
-    - **Main class**: `com.apsas.ServiceRegistryApplication` (hoặc tương tự)
-    - **Environment variables**: Để trống (dùng default)
-4. Click **Apply** → **OK**
 
 ### Bước 3: Khởi Động Services Theo Thứ Tự
 
