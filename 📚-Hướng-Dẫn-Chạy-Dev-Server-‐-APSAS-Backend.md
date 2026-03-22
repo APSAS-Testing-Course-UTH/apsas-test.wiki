@@ -214,6 +214,12 @@ services khởi động.
 
 ### 👥 Người Dùng (Identity Service)
 
+#### Admin (Quản Trị Viên)
+
+| Email | Password | Tên | Role |
+| --- | --- | --- | --- |
+| admin@apsas | admin | System Administrator | ADMIN |
+
 #### Instructors (Giảng Viên)
 
 | Email             | Password           | Tên         | Role       |
