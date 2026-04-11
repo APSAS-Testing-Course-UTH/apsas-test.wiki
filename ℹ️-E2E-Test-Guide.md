@@ -1,5 +1,3 @@
-# ℹ️ E2E Test Guide
-
 ## **1. Identity Service (Xác thực & Quản lý người dùng)**
 
 *Tập trung: Thao tác đăng ký, đăng nhập và bảo mật trên giao diện.*
